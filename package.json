@@ -1,0 +1,32 @@
+{
+  "name": "ecommerce-planetscale-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "postinstall": "prisma generate",
+    "db:push": "prisma db push",
+    "db:seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "5.18.0",
+    "@stripe/stripe-js": "3.0.0",
+    "currency.js": "2.0.4",
+    "next": "14.2.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "stripe": "16.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.12",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.41",
+    "prisma": "5.18.0",
+    "tailwindcss": "3.4.10",
+    "tsx": "4.19.1",
+    "typescript": "5.5.4"
+  }
+}
